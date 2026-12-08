@@ -1,0 +1,25 @@
+{
+  "name": "mlh-oss-adventure-cli",
+  "version": "1.0.0",
+  "description": "An interactive TypeScript CLI Choose-Your-Own-Adventure game about contributing to open source, built for MLH Global Hack Week: Open Source Week.",
+  "type": "module",
+  "main": "src/index.ts",
+  "bin": {
+    "oss-adventure": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "node src/index.ts",
+    "demo": "node src/index.ts --demo",
+    "test": "node --test test/engine.test.ts"
+  },
+  "keywords": [
+    "mlh",
+    "global-hack-week",
+    "open-source",
+    "typescript",
+    "cli",
+    "choose-your-own-adventure"
+  ],
+  "author": "Charles Smith (Charles-0509)",
+  "license": "MIT"
+}
